@@ -1,5 +1,7 @@
-* [Home][home]
+# siegeapi Docs
 * [Auth][auth]
+
+[🏠 Home][home]
 
 
 [home]: https://github.com/CNDRD/siegeapi/wiki
