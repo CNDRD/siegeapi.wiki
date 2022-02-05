@@ -1,18 +1,16 @@
-# siegeapi Docs  
-
 <center>
 
-[🏠 Home][home]  
+[🏠 Home 🏠][home]  
 
-[Auth 🔑][auth]
-[Player 🧑][player]
-[Operator 🎖][operator]
-[Gamemode 🎮][gamemode]
-[Weapon 🔫][weapon]
-[Platforms 🖥][platforms]
-[Examples ⛑][examples]  
+[Auth][auth] × 
+[Player][player] × 
+[Operator][operator] × 
+[Gamemode][gamemode] × 
+[Weapon][weapon] × 
+[Platforms][platforms] × 
+[Examples][examples] ×  
 
-[🏠 Home][home]  
+[🏠 Home 🏠][home]  
 
 </center>
 
