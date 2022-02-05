@@ -8,7 +8,7 @@
 * [Gamemode 🎮][gamemode]  
 * [Weapon 🔫][weapon]  
 * [Platforms 🖥][platforms]  
-* [Examples ⛑ (coming soon™)]  
+* [Examples ⛑ (coming soon™)][home]  
 
 [🏠 Home][home]  
 
