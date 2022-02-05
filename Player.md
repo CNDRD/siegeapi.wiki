@@ -1,3 +1,6 @@
+### `load_only_level(self) -> int`  
+Loads and returns only the level of the player, nothing else
+
 ### `.load_playtime() -> dict[str: int]`  
 Loads the `Player.pvp_time_played`, `Player.pve_time_played` and `Player.time_played`  
 _(Also returns these values)_  
@@ -20,6 +23,17 @@ Loads these values into the [`Player`](#player) object:
 |    `.gadgets_destroyed`    |     `.blind_kills`     |
 
 > **_NOTE:_** `.distance_travelled` Could be overflown, so if you see a funny number send a thank you letter to Ubi  
+
+### `.load_level() -> None`  
+Loads level and alpha pack percentage into the `Player` object
+
+### `.load_casual(self, region='EU', season=-1, data=None) -> Rank`
+Loads and returns the casual `Rank` object for the specified region and season (-1 = latest season)
+> Only a handful of recent seasons return any data, be careful
+
+### `.load_rank(self, region='EU', season=-1, data=None) -> Rank`
+Loads and returns the ranked `Rank` object for the specified region and season (-1 = latest season)
+> Only a handful of recent seasons return any data, be careful
 
 ### `.load_gamemodes() -> None`  
 Loads [`Gamemode`](#gamemode) objects into the current [`Player`](#player)  
