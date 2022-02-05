@@ -9,6 +9,7 @@
 * [Weapon][weapon]
 * [Platforms][platforms]
 
+* [Examples][examples]
 
 [home]: https://github.com/CNDRD/siegeapi/wiki
 [auth]: https://github.com/CNDRD/siegeapi/wiki/Auth
@@ -17,3 +18,4 @@
 [gamemode]: https://github.com/CNDRD/siegeapi/wiki/Gamemode
 [weapon]: https://github.com/CNDRD/siegeapi/wiki/Weapon
 [platforms]: https://github.com/CNDRD/siegeapi/wiki/Platforms
+[examples]: https://github.com/CNDRD/siegeapi/wiki/Examples
