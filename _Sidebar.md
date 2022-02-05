@@ -1,5 +1,7 @@
 # siegeapi Docs
 
+[🏠 Home][home]
+
 * [Auth][auth]
 * [Player][player]
 * [Operator][operator]
