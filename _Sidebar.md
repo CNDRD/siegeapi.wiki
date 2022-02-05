@@ -8,7 +8,9 @@
 * [Gamemode 🎮][gamemode]  
 * [Weapon 🔫][weapon]  
 * [Platforms 🖥][platforms]  
-* [Examples ⛑][examples]  
+* [Examples ⛑ (coming soon™)]  
+
+[🏠 Home][home]  
 
 [home]: https://github.com/CNDRD/siegeapi/wiki
 [auth]: https://github.com/CNDRD/siegeapi/wiki/Auth
