@@ -2,7 +2,7 @@
 
 [🏠 Home][home]  
 
-[Auth 🔑][auth]  
+##[Auth 🔑][auth]  
 [Player 🧑][player]  
 [Operator 🎖][operator]  
 [Gamemode 🎮][gamemode]  
