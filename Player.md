@@ -29,11 +29,13 @@ Loads level and alpha pack percentage into the `Player` object
 
 ### `.load_casual(self, region='EU', season=-1, data=None) -> Rank`
 Loads and returns the casual `Rank` object for the specified region and season (-1 = latest season)
-> Only a handful of recent seasons return any data, be careful
 
 ### `.load_rank(self, region='EU', season=-1, data=None) -> Rank`
 Loads and returns the ranked `Rank` object for the specified region and season (-1 = latest season)
-> Only a handful of recent seasons return any data, be careful
+
+> ⚠️ The following affects both `.load_rank()` & `.load_casual()`  
+> ⚠️ Only a handful of recent seasons return any data, others return a 500 error  
+> ⚠️ From my testing actual data is returned only from seasons `19` to `22` or `-8` to `-1`  
 
 ### `.load_gamemodes() -> None`  
 Loads [`Gamemode`](#gamemode) objects into the current [`Player`](#player)  
