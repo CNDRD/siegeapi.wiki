@@ -2,14 +2,14 @@
 
 [🏠 Home][home]
 
-* [Auth][auth]
-* [Player][player]
-* [Operator][operator]
-* [Gamemode][gamemode]
-* [Weapon][weapon]
-* [Platforms][platforms]
+[🔑 Auth][auth]
+[🧑 Player][player]
+[🎖 Operator][operator]
+[🎮 Gamemode][gamemode]
+[🔫 Weapon][weapon]
+[🖥 Platforms][platforms]
 
-* [Examples][examples]
+[⛑ Examples][examples]
 
 [home]: https://github.com/CNDRD/siegeapi/wiki
 [auth]: https://github.com/CNDRD/siegeapi/wiki/Auth
