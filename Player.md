@@ -72,7 +72,7 @@ Dict keys are lowercase operator names
 
 ### `.load_trends(block_duration = TrendBlockDuration.WEEKLY)`  
 Returns and loads (into `Player.trends`) `Trends` data  
-`TrendBlockDuration` = `.MONTHLY` / `.WEEKLY` / `.DAILY`  
+`TrendBlockDuration` can be `.MONTHLY` / `.WEEKLY` / `.DAILY`  
 
 
 ### `.load_everything()`  
