@@ -70,8 +70,9 @@ Loads all the available operators' statistics inside the [`Operator`](#operator)
 Dict keys are lowercase operator names  
 
 
-### `.load_trends()`
-Returns and loads (into `Player.trends`) `Trends` data
+### `.load_trends(block_duration = TrendBlockDuration.WEEKLY)`  
+Returns and loads (into `Player.trends`) `Trends` data  
+`TrendBlockDuration` = `.MONTHLY` / `.WEEKLY` / `.DAILY`  
 
 
 ### `.load_everything()`  
