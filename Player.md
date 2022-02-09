@@ -30,6 +30,8 @@ Loads level and alpha pack percentage into the `Player` object
 ### `.load_casual(self, region='emea', season=-1, data=None)`
 Loads and returns the casual `Rank` object for the specified region and season (-1 = latest season)
 
+> Valid region names are `emea`, `ncsa` & `apac`  
+
 ### `.load_rank(self, region='emea', season=-1, data=None)`
 Loads and returns the ranked `Rank` object for the specified region and season (-1 = latest season)
 
