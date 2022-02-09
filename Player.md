@@ -1,11 +1,11 @@
-### `load_only_level(self) -> int`  
+### `load_only_level(self)`  
 Loads and returns only the level of the player, nothing else
 
-### `.load_playtime() -> dict[str: int]`  
+### `.load_playtime()`  
 Loads the `Player.pvp_time_played`, `Player.pve_time_played` and `Player.time_played`  
 _(Also returns these values)_  
 
-### `.load_general() -> None`  
+### `.load_general()`  
 Loads these values into the [`Player`](#player) object:  
 
 |            Stat            |          Stat          |
@@ -24,20 +24,20 @@ Loads these values into the [`Player`](#player) object:
 
 > **_NOTE:_** `.distance_travelled` Could be overflown, so if you see a funny number send a thank you letter to Ubi  
 
-### `.load_level() -> None`  
+### `.load_level()`  
 Loads level and alpha pack percentage into the `Player` object
 
-### `.load_casual(self, region='EU', season=-1, data=None) -> Rank`
+### `.load_casual(self, region='EU', season=-1, data=None)`
 Loads and returns the casual `Rank` object for the specified region and season (-1 = latest season)
 
-### `.load_rank(self, region='EU', season=-1, data=None) -> Rank`
+### `.load_rank(self, region='EU', season=-1, data=None)`
 Loads and returns the ranked `Rank` object for the specified region and season (-1 = latest season)
 
 > ⚠️ The following affects both `.load_rank()` & `.load_casual()`  
 > ⚠️ Only a handful of recent seasons return any data, others return a 500 error  
 > ⚠️ From my testing actual data is returned only from seasons `18` to `22` or `-7` to `-1`  
 
-### `.load_gamemodes() -> None`  
+### `.load_gamemodes()`  
 Loads [`Gamemode`](#gamemode) objects into the current [`Player`](#player)  
 
 | `Gamemode` | `Player.` |
@@ -46,7 +46,7 @@ Loads [`Gamemode`](#gamemode) objects into the current [`Player`](#player)
 |   Casual   | `.casual` |
 |   T Hunt   | `.thunt`  |
 
-### `.load_weapon_types() -> None`  
+### `.load_weapon_types()`  
 Loads [`Weapon`](#weapon) type stats into `Player.weapons`  
 
 |      Weapon       |     types      |
@@ -65,9 +65,14 @@ Loads these values:
 |   `.shots`   |   bullets fired   |
 |   `.hits`    | bullets connected |
 
-### `.load_all_operators() -> dict[str: Operator]`  
+### `.load_all_operators()`  
 Loads all the available operators' statistics inside the [`Operator`](#operator) class and also returns them  
 Dict keys are lowercase operator names  
+
+
+### `.load_trends()`
+Returns and loads (into `Player.trends`) `Trends` data
+
 
 ### `.load_everything()`  
 As the name suggests, loads everything in one call  
