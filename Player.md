@@ -27,15 +27,13 @@ Loads these values into the [`Player`](#player) object:
 ### `.load_level()`  
 Loads level and alpha pack percentage into the `Player` object
 
-### `.load_casual(self, region='EU', season=-1, data=None)`
+### `.load_casual(self, region='emea', season=-1, data=None)`
 Loads and returns the casual `Rank` object for the specified region and season (-1 = latest season)
 
-### `.load_rank(self, region='EU', season=-1, data=None)`
+### `.load_rank(self, region='emea', season=-1, data=None)`
 Loads and returns the ranked `Rank` object for the specified region and season (-1 = latest season)
 
-> ⚠️ The following affects both `.load_rank()` & `.load_casual()`  
-> ⚠️ Only a handful of recent seasons return any data, others return a 500 error  
-> ⚠️ From my testing actual data is returned only from seasons `18` to `22` or `-7` to `-1`  
+> Valid region names are `emea`, `ncsa` & `apac`  
 
 ### `.load_gamemodes()`  
 Loads [`Gamemode`](#gamemode) objects into the current [`Player`](#player)  
