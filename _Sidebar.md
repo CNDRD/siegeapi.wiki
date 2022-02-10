@@ -1,6 +1,8 @@
+<a href="https://github.com/CNDRD/siegeapi/wiki">
 <img width="250" src="https://raw.githubusercontent.com/CNDRD/siegeapi/master/assets/siegeapi-banner.png" />
+</a>
 
-[🏠 Home][home]  
+
 
 * [Auth 🔑][auth]  
 * [Player 🧑][player]  
