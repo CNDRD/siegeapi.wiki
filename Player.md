@@ -1,4 +1,4 @@
-### `load_only_level(self)`  
+### `.load_only_level(self)`  
 Loads and returns only the level of the player, nothing else
 
 ### `.load_playtime()`  
