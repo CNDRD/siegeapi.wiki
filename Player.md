@@ -1,5 +1,8 @@
-### `.load_only_level(self)`  
-Loads and returns only the level of the player, nothing else
+### `.load_only_level()`  
+Loads and returns only the level of the player, nothing else  
+
+### `.is_currently_online()`  
+Checks if the given Player is currently online/away/dnd and/or in game and returns that information
 
 ### `.load_playtime()`  
 Loads the `Player.pvp_time_played`, `Player.pve_time_played` and `Player.time_played`  
