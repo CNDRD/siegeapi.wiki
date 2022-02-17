@@ -12,6 +12,8 @@
 
 [🤺 Operator 🤺][operator_v2]
 
+[🏹 WeaponType 🏹][weapontype_v2]
+
 ***
 
 [🏠 Home 🏠][home]  
@@ -24,3 +26,4 @@
 [gamemode_v2]: https://github.com/CNDRD/siegeapi/wiki/Gamemode-V2
 [rank_v2]: https://github.com/CNDRD/siegeapi/wiki/Rank-V2
 [operator_v2]: https://github.com/CNDRD/siegeapi/wiki/Operator-v2
+[weapontype_v2]: https://github.com/CNDRD/siegeapi/wiki/WeaponType-V2
