@@ -18,8 +18,8 @@
 
 [🏠 Home][home]  
 
-[docs_v1]: https://github.com/CNDRD/siegeapi/wiki/Docs_V1
-[docs_v2]: https://github.com/CNDRD/siegeapi/wiki/Docs_V2
+[docs_v1]: https://github.com/CNDRD/siegeapi/wiki/Docs-V1
+[docs_v2]: https://github.com/CNDRD/siegeapi/wiki/Docs-V2
 
 [auth]: https://github.com/CNDRD/siegeapi/wiki/Auth
 [player]: https://github.com/CNDRD/siegeapi/wiki/Player
