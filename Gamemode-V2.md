@@ -1,44 +1,46 @@
 
 ## *class* siegeapi.**Gamemode()**  
 
-### Attributes *(Ranked & Casual)*
-* **won**
-* **lost**
-* **time_played**
-* **played**
-* **kills**
-* **deaths**
+### Attributes *(Ranked & Casual)*  
+* **name** *`str`*  
+* **won** *`int`*  
+* **lost** *`int`*  
+* **time_played** *`int`*  
+* **played** *`int`*  
+* **kills** *`int`*  
+* **deaths** *`int`*  
 
-### Attributes *(Terrorist Hunt)*
-* **deaths**
-* **penetration_kills**
-* **matches_won**
-* **bullets_hit**
-* **melee_kills**
-* **bullets_fired**
-* **matches_played**
-* **kill_assists**
-* **time_played**
-* **revives**
-* **kills**
-* **headshots**
-* **matches_lost**
-* **dbno_assists**
-* **suicides**
-* **barricades_deployed**
-* **reinforcements_deployed**
-* **total_xp**
-* **rappel_breaches**
-* **distance_travelled**
-* **revives_denied**
-* **dbnos**
-* **gadgets_destroyed**
-* **areas_secured**
-* **areas_defended**
-* **areas_contested**
-* **hostages_rescued**
-* **hostages_defended**
-* **blind_kills**
+### Attributes *(Terrorist Hunt)*  
+* **name** *`str`*  
+* **deaths** *`int`*  
+* **penetration_kills** *`int`*  
+* **matches_won** *`int`*  
+* **bullets_hit** *`int`*  
+* **melee_kills** *`int`*  
+* **bullets_fired** *`int`*  
+* **matches_played** *`int`*  
+* **kill_assists** *`int`*  
+* **time_played** *`int`*  
+* **revives** *`int`*  
+* **kills** *`int`*  
+* **headshots** *`int`*  
+* **matches_lost** *`int`*  
+* **dbno_assists** *`int`*  
+* **suicides** *`int`*  
+* **barricades_deployed** *`int`*  
+* **reinforcements_deployed** *`int`*  
+* **total_xp** *`int`*  
+* **rappel_breaches** *`int`*  
+* **distance_travelled** *`int`*  
+* **revives_denied** *`int`*  
+* **dbnos** *`int`*  
+* **gadgets_destroyed** *`int`*  
+* **areas_secured** *`int`*  
+* **areas_defended** *`int`*  
+* **areas_contested** *`int`*  
+* **hostages_rescued** *`int`*  
+* **hostages_defended** *`int`*  
+* **blind_kills** *`int`*  
 
 
 ### Methods  
