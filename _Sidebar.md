@@ -6,7 +6,7 @@
 * [Auth 🔐][auth_v2]  
 * [Player 🪖][player_v2]  
 
-###  
+[🏠 Home][home]  
 
 # v1:
 * [Auth 🔑][auth]  
