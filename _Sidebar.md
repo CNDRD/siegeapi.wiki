@@ -8,8 +8,8 @@
   * [Gamemode 🎮][gamemode_v2]  
   * [Rank 🎖️][rank_v2]  
   * [Operator 🤺][operator_v2]
-  * [🏹 WeaponType 🏹][weapontype_v2]
-  * [🔫 Weapons 🔫][weapons_v2]
+  * [WeaponType 🏹][weapontype_v2]
+  * [Weapons 🔫][weapons_v2]
 
 [🏠 Home][home]  
 
