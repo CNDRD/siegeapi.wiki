@@ -14,6 +14,8 @@
 
 [🏹 WeaponType 🏹][weapontype_v2]
 
+[🔫 Weapons 🔫][weapons_v2]
+
 ***
 
 [🏠 Home 🏠][home]  
@@ -27,3 +29,4 @@
 [rank_v2]: https://github.com/CNDRD/siegeapi/wiki/Rank-V2
 [operator_v2]: https://github.com/CNDRD/siegeapi/wiki/Operator-v2
 [weapontype_v2]: https://github.com/CNDRD/siegeapi/wiki/WeaponType-V2
+[weapons_v2]: https://github.com/CNDRD/siegeapi/wiki/Weapons-V2
