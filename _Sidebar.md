@@ -5,7 +5,6 @@
 # [v2][docs_v2]  
 * [Auth 🔐][auth_v2]  
 * [Player 🪖][player_v2]  
-
   * [Gamemode 🎮][gamemode_v2]  
   * [Rank 🎖️][rank_v2]  
 
@@ -14,10 +13,10 @@
 # [v1][docs_v1]  
 * [Auth 🔑][auth]  
 * [Player 🧑][player]  
-* [Operator 🎖][operator]  
-* [Gamemode 🎮][gamemode]  
-* [Weapon 🔫][weapon]  
-* [Platforms 🖥][platforms]  
+  * [Operator 🎖][operator]  
+  * [Gamemode 🎮][gamemode]  
+  * [Weapon 🔫][weapon]  
+  * [Platforms 🖥][platforms]  
 
 [🏠 Home][home]  
 
