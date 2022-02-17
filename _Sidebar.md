@@ -26,5 +26,5 @@
 [platforms]: https://github.com/CNDRD/siegeapi/wiki/Platforms
 
 [home]: https://github.com/CNDRD/siegeapi/wiki
-[auth_v2]: https://github.com/CNDRD/siegeapi/wiki/Auth
-[player_v2]: https://github.com/CNDRD/siegeapi/wiki/Player
+[auth_v2]: https://github.com/CNDRD/siegeapi/wiki/Auth-V2
+[player_v2]: https://github.com/CNDRD/siegeapi/wiki/Player-V2
