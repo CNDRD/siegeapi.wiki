@@ -2,7 +2,7 @@
 <img width="250" src="https://raw.githubusercontent.com/CNDRD/siegeapi/master/assets/siegeapi-banner.png" />
 </a>
 
-## v2: 
+# v2: 
 * [Auth 🔐][auth_v2]  
 * [Player 🪖][player_v2]  
 
