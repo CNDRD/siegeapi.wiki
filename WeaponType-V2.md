@@ -1,5 +1,5 @@
 
-## *class* siegeapi.**WeaponType ()**  
+## *class* siegeapi.**WeaponType()**  
 
 ### Attributes  
 * **type** *`int`* ⇒ Number of the weapon type. E.g.: `1 - 8`  
