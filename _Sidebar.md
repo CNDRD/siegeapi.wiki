@@ -2,23 +2,29 @@
 <img width="250" src="https://raw.githubusercontent.com/CNDRD/siegeapi/master/assets/siegeapi-banner.png" />
 </a>
 
+## v2: 
+* [Auth 🔐][auth_v2]  
+* [Player 🪖][player_v2]  
+
 ###  
 
+# v1:
 * [Auth 🔑][auth]  
 * [Player 🧑][player]  
 * [Operator 🎖][operator]  
 * [Gamemode 🎮][gamemode]  
 * [Weapon 🔫][weapon]  
 * [Platforms 🖥][platforms]  
-* [Examples ⛑ (coming soon™)][home]  
 
 [🏠 Home][home]  
 
-[home]: https://github.com/CNDRD/siegeapi/wiki
 [auth]: https://github.com/CNDRD/siegeapi/wiki/Auth
 [player]: https://github.com/CNDRD/siegeapi/wiki/Player
 [operator]: https://github.com/CNDRD/siegeapi/wiki/Operator
 [gamemode]: https://github.com/CNDRD/siegeapi/wiki/Gamemode
 [weapon]: https://github.com/CNDRD/siegeapi/wiki/Weapon
 [platforms]: https://github.com/CNDRD/siegeapi/wiki/Platforms
-[examples]: https://github.com/CNDRD/siegeapi/wiki/Examples
+
+[home]: https://github.com/CNDRD/siegeapi/wiki
+[auth_v2]: https://github.com/CNDRD/siegeapi/wiki/Auth
+[player_v2]: https://github.com/CNDRD/siegeapi/wiki/Player
