@@ -10,6 +10,8 @@
 
 [🎖️ Rank 🎖️][rank_v2]
 
+***
+
 [🏠 Home 🏠][home]  
 
 </div>
