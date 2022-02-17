@@ -2,13 +2,13 @@
 <img width="250" src="https://raw.githubusercontent.com/CNDRD/siegeapi/master/assets/siegeapi-banner.png" />
 </a>
 
-# v2  
+# [v2][docs_v2]  
 * [Auth 🔐][auth_v2]  
 * [Player 🪖][player_v2]  
 
 [🏠 Home][home]  
 
-# v1  
+# [v1][docs_v1]  
 * [Auth 🔑][auth]  
 * [Player 🧑][player]  
 * [Operator 🎖][operator]  
@@ -17,6 +17,9 @@
 * [Platforms 🖥][platforms]  
 
 [🏠 Home][home]  
+
+[docs_v1]: https://github.com/CNDRD/siegeapi/wiki/Docs_V1
+[docs_v2]: https://github.com/CNDRD/siegeapi/wiki/Docs_V2
 
 [auth]: https://github.com/CNDRD/siegeapi/wiki/Auth
 [player]: https://github.com/CNDRD/siegeapi/wiki/Player
