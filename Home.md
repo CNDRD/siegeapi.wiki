@@ -8,8 +8,9 @@
 </div>
 <div align="center">
     <h3>
-    <a href="https://github.com/CNDRD/siegeapi/wiki/Docs_V2">v2 Docs 🆕</a>
-    <br/><br/>
-    <a href="https://github.com/CNDRD/siegeapi/wiki/Docs_V1">v1 Docs 👻</a>
+        <a href="https://github.com/CNDRD/siegeapi/wiki/Docs_V2">v2 Docs 🆕</a>
     </h3>
+    <h4>
+        <a href="https://github.com/CNDRD/siegeapi/wiki/Docs_V1">v1 Docs 👻</a>
+    </h4>
 </div>
