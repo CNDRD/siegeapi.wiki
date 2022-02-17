@@ -9,6 +9,8 @@
 [🔫 Weapon 🔫][weapon]  
 [🖥 Platforms 🖥][platforms]  
 
+***
+
 [🏠 Home 🏠][home]  
 
 </div>
