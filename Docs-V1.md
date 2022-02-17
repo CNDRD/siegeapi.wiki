@@ -3,10 +3,15 @@
 ## v1 Docs
 
 [🔑 Auth 🔑][auth]  
+
 [🧑 Player 🧑][player]  
+
 [🎖 Operator 🎖][operator]  
+
 [🎮 Gamemode 🎮][gamemode]  
+
 [🔫 Weapon 🔫][weapon]  
+
 [🖥 Platforms 🖥][platforms]  
 
 ***
