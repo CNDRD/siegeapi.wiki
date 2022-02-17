@@ -5,6 +5,7 @@
 # [v2][docs_v2]  
 * [Auth 🔐][auth_v2]  
 * [Player 🪖][player_v2]  
+
   * [Gamemode 🎮][gamemode_v2]  
   * [Rank 🎖️][rank_v2]  
 
