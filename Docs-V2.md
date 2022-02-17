@@ -3,9 +3,11 @@
 ## v2 Docs
 
 [🔐 Auth 🔐][auth_v2]  
+
 [🪖 Player 🪖][player_v2]  
 
 [🎮 Gamemode 🎮][gamemode_v2]  
+
 [🎖️ Rank 🎖️][rank_v2]
 
 [🏠 Home 🏠][home]  
