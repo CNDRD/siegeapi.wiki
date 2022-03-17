@@ -14,15 +14,15 @@
 ### Methods  
 * **get_player(name=None, platform=None, uid=None)**  
   * `name` *str* ⇒ players' current Ubisoft username  
-  * `platform` *Platforms* ⇒ the platform this username is playing on *([Platforms][Platforms])*  
   * `uid` *str* ⇒ players' Ubisoft UID  
+  * `platform` *str* ⇒ Defaults to `"emea"` *([Platforms][Platforms])*  
   * ❗*Either `names` or `uids` and `platform` must be present*  
 
 * **get_player_batch(platform, names=None, uids=None)**  
-  * `platform` *Platforms* ⇒ the platform this username is playing on *([Platforms][Platforms])*  
   * `names` *list[str]* ⇒ players' current Ubisoft username  
   * `uids` *list[str]* ⇒ players' Ubisoft UID  
-  * ❔*Calls `get_player` on every `name`/`uid` that gets passed to this*  
+  * `platform` *str* ⇒ Defaults to `"emea"` *([Platforms][Platforms])*  
+  * ❔*Calls `get_player` on every `name`/`uid` in the list that gets passed to this*  
   * ❗*Either `names` or `uids` and `platform` must be present*  
 
 * **close**  
