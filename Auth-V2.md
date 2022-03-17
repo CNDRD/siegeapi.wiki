@@ -1,17 +1,17 @@
 
-## *class* siegeapi.**Auth( *email=None, password=None, token=None, appid=None* )**  
+# *class* siegeapi.**Auth( *email=None, password=None, token=None, appid=None* )**  
 
-### Parameters  
+## Parameters  
 * **email** *`str`* ⇒ Ubi account email
 * **password** *`str`* ⇒ Ubi account password
 * **token** *`str`* ⇒ Pre-generated token *(Automatically generated from email+password)*
 
-### Attributes  
+## Attributes  
 * **profileid** *`str`*  
 * **userid** *`str`*  
 > Both should be the same 👉 ID of the account used to log in  
 
-### Methods  
+## Methods  
 * **get_player(name=None, platform=None, uid=None)**  
   * `name` *str* ⇒ players' current Ubisoft username  
   * `uid` *str* ⇒ players' Ubisoft UID  
