@@ -6,6 +6,7 @@
 * **casual** *`Gamemode`*  
 * **ranked** *`Gamemode`*  
 * **unranked** *`Gamemode`*  
+* **newcomer** *`Gamemode`* _Added in v2.0.2_  
 
 ***
 
