@@ -46,9 +46,3 @@
   * **time_alive_per_match** *`float`*  
   * **time_dead_per_match** *`float`*  
   * **distance_per_round** *`float`*  
-  * **health** *`int`*  
-  * **armor** *`int`*  
-  * **unit** *`int`*  
-  * **country_code** *`int`*  
-  * **year_introduced** *`int`*  
-  * **icon_url** *`int`* ⇒ Imgur URL
