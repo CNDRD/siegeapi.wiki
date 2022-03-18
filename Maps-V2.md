@@ -6,6 +6,7 @@
 * **casual** *`MapRoles`*  
 * **ranked** *`MapRoles`*  
 * **unranked** *`MapRoles`*  
+* **newcomer** *`MapRoles`* _(Added in v2.0.3)_  
 
 ***
 
