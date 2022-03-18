@@ -6,6 +6,7 @@
 * **casual** *`OperatorsGameMode`*  
 * **ranked** *`OperatorsGameMode`*  
 * **unranked** *`OperatorsGameMode`*  
+* **newcomer** *`Gamemode`* _(Added in v2.0.3)_  
 
 ***
 
