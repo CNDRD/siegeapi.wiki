@@ -2,7 +2,12 @@
 <img width="250" src="https://raw.githubusercontent.com/CNDRD/siegeapi/master/assets/siegeapi-banner.png" />
 </a>
 
+<details open>
+<summary>
+
 # [v2][docs_v2]  
+</summary>
+
 * [Auth 🔐][auth_v2]  
 * [Player 🪖][player_v2]  
   * [Trends 🗓️][trends_v2]
@@ -11,13 +16,22 @@
   * [Gamemodes 🎮][gamemodes_v2]  
   * [Maps 🗺️][maps_v2]
 
+</details>
+
+<details>
+<summary>
+
 # [v1][docs_v1]  
+</summary>
+
 * [Auth 🔑][auth]  
 * [Player 🧑][player]  
   * [Operator 🎖][operator]  
   * [Gamemode 🎮][gamemode]  
   * [Weapon 🔫][weapon]  
   * [Platforms 🖥][platforms]  
+
+</details>
 
 [🏠 Home][home]  
 
