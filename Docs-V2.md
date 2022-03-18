@@ -28,6 +28,6 @@
 [player_v2]: https://github.com/CNDRD/siegeapi/wiki/Player-V2
 [trends_v2]: https://github.com/CNDRD/siegeapi/wiki/Trends-V2
 [weapons_v2]: https://github.com/CNDRD/siegeapi/wiki/Weapons-V2
-[operators_v2]: https://github.com/CNDRD/siegeapi/wiki/Operators-v2
+[operators_v2]: https://github.com/CNDRD/siegeapi/wiki/Operators-V2
 [gamemodes_v2]: https://github.com/CNDRD/siegeapi/wiki/Gamemodes-V2
 [maps_v2]: https://github.com/CNDRD/siegeapi/wiki/Maps-V2
