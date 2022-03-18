@@ -6,7 +6,7 @@
 * **casual** *`TrendsGameMode`*  
 * **ranked** *`TrendsGameMode`*  
 * **unranked** *`TrendsGameMode`*  
-* **newcomer** *`Gamemode`* _(Added in v2.0.3)_  
+* **newcomer** *`TrendsGameMode`* _(Added in v2.0.3)_  
 
 ***
 
