@@ -6,6 +6,7 @@
 * **casual** *`WeaponsGameMode`*  
 * **ranked** *`WeaponsGameMode`*  
 * **unranked** *`WeaponsGameMode`*  
+* **newcomer** *`Gamemode`* _(Added in v2.0.3)_  
 
 ***
 
