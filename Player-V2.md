@@ -27,6 +27,10 @@
 * **maps** *`Maps`* ⇒ [Maps][_Maps]  
 
 ## Methods  
+* **set_timespan_dates(start_date: str, end_date: str) -> None**  
+  * Sets _start_ & _end_ dates for time constraining the data that gets returned by the API
+  > Be aware of setting the date too far into the past when getting [`Trends`][_Trends] data because Ubi have been recording them since pretty recently so you will get a lot of empty datapoints
+
 * **load_playtime() -> None**  
   * Loads `pvp_time_played`, `pve_time_played` & `total_time_played`  
 
