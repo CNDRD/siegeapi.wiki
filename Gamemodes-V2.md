@@ -8,6 +8,14 @@
 * **unranked** *`Gamemode`*  
 * **newcomer** *`Gamemode`* _(Added in v2.0.2)_  
 
+### Methods
+* **get_timespan_dates() -> dict[str: str]**  
+  * Gets _start_ & _end_ dates that get returned by the API  
+  * Updated with every call  
+  > Returns `{'start_date': '20211205', 'end_date': '20220405'}`  
+
+  > _Added in v2.1.2_
+
 ***
 
 ## *class* siegeapi.**Gamemode()**  
