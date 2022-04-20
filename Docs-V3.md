@@ -6,7 +6,7 @@
 
 ### [🪖 Player 🪖][player_v3]  
 
-[🎖️ Rank 🎖️][rank_v3]
+[🎖️ Rank 🎖️][rank_v2]
 
 [🗓️ Trends 🗓️][trends_v2]
 
@@ -28,7 +28,7 @@
 [home]: https://github.com/CNDRD/siegeapi/wiki/
 [auth_v2]: https://github.com/CNDRD/siegeapi/wiki/Auth-V2
 [player_v3]: https://github.com/CNDRD/siegeapi/wiki/Player-V3
-[rank_v3]: https://github.com/CNDRD/siegeapi/wiki/Rank-V3
+[rank_v2]: https://github.com/CNDRD/siegeapi/wiki/Rank-V2
 [trends_v2]: https://github.com/CNDRD/siegeapi/wiki/Trends-V2
 [weapons_v2]: https://github.com/CNDRD/siegeapi/wiki/Weapons-V2
 [operators_v2]: https://github.com/CNDRD/siegeapi/wiki/Operators-V2
