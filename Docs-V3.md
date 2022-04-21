@@ -1,6 +1,6 @@
 <div align="center">
 
-## v2 Docs
+## v3 Docs
 
 ### [🔐 Auth 🔐][auth_v2]  
 
