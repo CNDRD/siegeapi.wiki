@@ -14,8 +14,6 @@
 
 [🤺 Operators 🤺][operators]
 
-[🎮 Gamemodes 🎮][gamemodes]  
-
 [🗺️ Maps 🗺️][maps]
 
 
@@ -32,5 +30,4 @@
 [trends]: https://github.com/CNDRD/siegeapi/wiki/Trends-V2
 [weapons]: https://github.com/CNDRD/siegeapi/wiki/Weapons-V4
 [operators]: https://github.com/CNDRD/siegeapi/wiki/Operators-V4
-[gamemodes]: https://github.com/CNDRD/siegeapi/wiki/Gamemodes-V2
 [maps]: https://github.com/CNDRD/siegeapi/wiki/Maps-V2
