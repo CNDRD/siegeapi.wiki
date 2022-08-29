@@ -13,7 +13,7 @@
   * [Rank 🎖️][rank_v2]
   * [Trends 🗓️][trends_v2]
   * [Weapons 🔫][weapons_v4]
-  * [Operators 🤺][operators_v2]
+  * [Operators 🤺][operators_v4]
   * [Gamemodes 🎮][gamemodes_v2]  
   * [Maps 🗺️][maps_v2]
 
@@ -95,5 +95,5 @@
 
 [player_v3]: https://github.com/CNDRD/siegeapi/wiki/Player-V3
 
-
 [weapons_v4]: https://github.com/CNDRD/siegeapi/wiki/Weapons-V4
+[operators_v4]: https://github.com/CNDRD/siegeapi/wiki/Operators-V4
