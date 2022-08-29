@@ -14,7 +14,6 @@
   * [Trends 🗓️][trends_v2]
   * [Weapons 🔫][weapons_v4]
   * [Operators 🤺][operators_v4]
-  * [Gamemodes 🎮][gamemodes_v2]  
   * [Maps 🗺️][maps_v2]
 
 </details>
