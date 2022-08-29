@@ -2,21 +2,21 @@
 
 ## v4 Docs
 
-### [🔐 Auth 🔐][auth_v2]  
+### [🔐 Auth 🔐][auth]  
 
-### [🪖 Player 🪖][player_v3]  
+### [🪖 Player 🪖][player]  
 
-[🎖️ Rank 🎖️][rank_v2]
+[🎖️ Rank 🎖️][rank]
 
-[🗓️ Trends 🗓️][trends_v2]
+[🗓️ Trends 🗓️][trends]
 
-[🔫 Weapons 🔫][weapons_v4]
+[🔫 Weapons 🔫][weapons]
 
-[🤺 Operators 🤺][operators_v2]
+[🤺 Operators 🤺][operators]
 
-[🎮 Gamemodes 🎮][gamemodes_v2]  
+[🎮 Gamemodes 🎮][gamemodes]  
 
-[🗺️ Maps 🗺️][maps_v2]
+[🗺️ Maps 🗺️][maps]
 
 
 ***
@@ -26,11 +26,11 @@
 </div>
 
 [home]: https://github.com/CNDRD/siegeapi/wiki/
-[auth_v2]: https://github.com/CNDRD/siegeapi/wiki/Auth-V2
-[player_v3]: https://github.com/CNDRD/siegeapi/wiki/Player-V3
-[rank_v2]: https://github.com/CNDRD/siegeapi/wiki/Rank-V2
-[trends_v2]: https://github.com/CNDRD/siegeapi/wiki/Trends-V2
-[weapons_v4]: https://github.com/CNDRD/siegeapi/wiki/Weapons-V4
-[operators_v2]: https://github.com/CNDRD/siegeapi/wiki/Operators-V2
-[gamemodes_v2]: https://github.com/CNDRD/siegeapi/wiki/Gamemodes-V2
-[maps_v2]: https://github.com/CNDRD/siegeapi/wiki/Maps-V2
+[auth]: https://github.com/CNDRD/siegeapi/wiki/Auth-V2
+[player]: https://github.com/CNDRD/siegeapi/wiki/Player-V3
+[rank]: https://github.com/CNDRD/siegeapi/wiki/Rank-V2
+[trends]: https://github.com/CNDRD/siegeapi/wiki/Trends-V2
+[weapons]: https://github.com/CNDRD/siegeapi/wiki/Weapons-V4
+[operators]: https://github.com/CNDRD/siegeapi/wiki/Operators-V4
+[gamemodes]: https://github.com/CNDRD/siegeapi/wiki/Gamemodes-V2
+[maps]: https://github.com/CNDRD/siegeapi/wiki/Maps-V2
