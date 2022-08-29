@@ -5,6 +5,23 @@
 <details open>
 <summary>
 
+# [v4][docs_v4]  
+</summary>
+
+* [Auth 🔐][auth_v2]  
+* [Player 🪖][player_v3]  
+  * [Rank 🎖️][rank_v2]
+  * [Trends 🗓️][trends_v2]
+  * [Weapons 🔫][weapons_v4]
+  * [Operators 🤺][operators_v2]
+  * [Gamemodes 🎮][gamemodes_v2]  
+  * [Maps 🗺️][maps_v2]
+
+</details>
+
+<details>
+<summary>
+
 # [v3][docs_v3]  
 </summary>
 
@@ -56,6 +73,7 @@
 [docs_v1]: https://github.com/CNDRD/siegeapi/wiki/Docs-V1
 [docs_v2]: https://github.com/CNDRD/siegeapi/wiki/Docs-V2
 [docs_v3]: https://github.com/CNDRD/siegeapi/wiki/Docs-V3
+[docs_v4]: https://github.com/CNDRD/siegeapi/wiki/Docs-V4
 
 [home]: https://github.com/CNDRD/siegeapi/wiki
 
@@ -76,3 +94,6 @@
 [maps_v2]: https://github.com/CNDRD/siegeapi/wiki/Maps-V2
 
 [player_v3]: https://github.com/CNDRD/siegeapi/wiki/Player-V3
+
+
+[weapons_v4]: https://github.com/CNDRD/siegeapi/wiki/Weapons-V4
