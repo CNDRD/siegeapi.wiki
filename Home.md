@@ -7,14 +7,14 @@
 
 </div>
 <div align="center">
-    <h3>
+    <h1>
         <a href="https://github.com/CNDRD/siegeapi/wiki/Docs-V4">v4 Docs 🆕</a>
-    </h3>
+    </h1>
     <h4>
-        <a href="https://github.com/CNDRD/siegeapi/wiki/Docs-V1">v1 Docs 💀</a>
+        <a href="https://github.com/CNDRD/siegeapi/wiki/Docs-V1">v1 💀</a>
         <span> | </span>
-        <a href="https://github.com/CNDRD/siegeapi/wiki/Docs-V2">v2 Docs 💀</a>
+        <a href="https://github.com/CNDRD/siegeapi/wiki/Docs-V2">v2 💀</a>
         <span> | </span>
-        <a href="https://github.com/CNDRD/siegeapi/wiki/Docs-V3">v3 Docs 👻</a>
+        <a href="https://github.com/CNDRD/siegeapi/wiki/Docs-V3">v3 👻</a>
     </h4>
 </div>
